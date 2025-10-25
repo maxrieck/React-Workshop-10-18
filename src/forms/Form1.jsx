@@ -1,10 +1,11 @@
 import React, { useState, useContext, } from 'react'
 import FormContext from './FormContext'
 import { useNavigate } from 'react-router-dom'
+import './Form.css'
 
 const Form1 = () => {
 
-    const {state, dispatch} = useContext(FormContext)
+    const { dispatch} = useContext(FormContext)
 
     const [newName, setNewName] = useState('')    
     const [newEmail, setNewEmail] = useState('')
@@ -25,16 +26,20 @@ const Form1 = () => {
 
 
   return (
-    <div>
+    <div className='formBackground'>
 
-        <form onSubmit={handleForm}>
+        <form className='formMain' onSubmit={handleForm}>
 
-            <input type="text"
+            <h2>Registration Form</h2>
+
+            <input type="text" 
+                placeholder='Your Name'
                 value={newName}
                 onChange={e => setNewName(e.target.value)}            
             />
 
-            <input type="text"
+            <input type="text" 
+                placeholder='Your Email'
                 value={newEmail}
                 onChange={e => setNewEmail(e.target.value)}            
             />

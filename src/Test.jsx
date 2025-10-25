@@ -15,6 +15,8 @@ const Test = () => {
                 <li key={index}>{date?.toString?.()}</li>
             ))}
         </ul>
+         <p>{state.formData.location}</p>
+          <p>{state.formData.perNight}</p>
     </div>
   )
 }
